@@ -40,4 +40,5 @@ https://docs.docker.com/installation/#installation
 
 ~#:pipework br0 test 192.168.184.11/24@192.168.184.210.进入容器查看ip
 
-~#:docker attach test打完收工
+~#:docker attach test
+收工
